@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roza's Café | Creative Corners. Caffeine Dreams.</title>
+    <meta name="description"
+        content="Luxury modern café in Aurangabad. Experience premium coffee, wood-fired pizzas, and artistic ambiance.">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+</head>
+
+<body>
+
+    <nav id="navbar">
+        <a href="#" class="logo">ROZA'S</a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#ambiance">Ambiance</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="nav-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <div class="mobile-drawer" id="mobile-nav">
+        <a href="#about" onclick="toggleMenu()">About</a>
+        <a href="#menu" onclick="toggleMenu()">Menu</a>
+        <a href="#ambiance" onclick="toggleMenu()">Ambiance</a>
+        <a href="#contact" onclick="toggleMenu()">Contact</a>
+    </div>
+
+    <header class="hero">
+        <video autoplay muted loop playsinline class="hero-video-bg">
+            <source src="assets/img/roza_hero.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <span class="hero-tagline">Aurangabad, Maharashtra</span>
+            <h1>ROZA'S</h1>
+            <div class="hero-cta">
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                <a href="#contact" class="btn btn-outline"
+                    style="border-color: var(--cream); color: var(--cream); margin-left: 10px;">Visit Us</a>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span></span>
+            <p style="font-size: 10px; letter-spacing: 2px; text-transform: uppercase;">Scroll</p>
+        </div>
+    </header>
+
+    <section class="about" id="about">
+        <div class="about-bg-text">est. 2020</div>
+        <div class="about-grid">
+            <div class="about-image reveal"></div>
+            <div class="about-text reveal">
+                <span class="section-label">Our Philosophy</span>
+                <h2 class="section-title">Creative corners. <br>Caffeine dreams.</h2>
+                <div class="divider"></div>
+                <p>Roza's Café is more than just a destination; it's a curated escape for the thinkers, the dreamers,
+                    and the coffee purists of Aurangabad.</p>
+                <p>We believe in the art of slow-living. Every wood-fired pizza and every hand-poured cup is a testament
+                    to our dedication to quality and atmosphere.</p>
+                <a href="#ambiance" class="btn btn-outline">Our Story</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu" id="menu">
+        <div class="menu-header">
+            <span class="section-label">The Selection</span>
+            <h2 class="section-title">Curated Flavours</h2>
+        </div>
+
+        <div class="menu-tabs">
+            <button class="menu-tab active" onclick="filterMenu('all')">All</button>
+            <button class="menu-tab" onclick="filterMenu('drinks')">Café Drinks</button>
+            <button class="menu-tab" onclick="filterMenu('pizza')">Pizza</button>
+            <button class="menu-tab" onclick="filterMenu('chinese')">Chinese</button>
+        </div>
+
+        <div class="menu-grid active reveal" id="menu-container">
+            <div class="menu-item" data-category="drinks">
+                <div class="mi-info">
+                    <h4>Cold Coffee</h4>
+                    <p>Rich, chilled, and double-whipped classic.</p>
+                </div>
+                <div class="mi-price">₹120</div>
+            </div>
+            <div class="menu-item" data-category="drinks">
+                <div class="mi-info">
+                    <h4>Rose Gold Latte</h4>
+                    <p>Espresso with steamed milk and organic rose syrup.</p>
+                </div>
+                <div class="mi-price">₹150</div>
+            </div>
+            <div class="menu-item" data-category="pizza">
+                <div class="mi-info">
+                    <h4>Paneer Tikka Pizza</h4>
+                    <p>Wood-fired crust with marinated paneer cubes.</p>
+                </div>
+                <div class="mi-price">₹240</div>
+            </div>
+            <div class="menu-item" data-category="pizza">
+                <div class="mi-info">
+                    <h4>Classic Margherita</h4>
+                    <p>Fresh mozzarella, basil, and San Marzano tomatoes.</p>
+                </div>
+                <div class="mi-price">₹180</div>
+            </div>
+            <div class="menu-item" data-category="chinese">
+                <div class="mi-info">
+                    <h4>Schezwan Hakka</h4>
+                    <p>Wok-tossed noodles with fiery home-made Schezwan.</p>
+                </div>
+                <div class="mi-price">₹180</div>
+            </div>
+            <div class="menu-item" data-category="drinks">
+                <div class="mi-info">
+                    <h4>Matcha Frappe</h4>
+                    <p>Ceremonial grade matcha blended with cream.</p>
+                </div>
+                <div class="mi-price">₹180</div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 4rem;">
+            <p style="font-size: 14px; opacity: 0.6; margin-bottom: 1rem;">Average cost for two: ₹450</p>
+            <a href="#" class="btn btn-primary" style="background: var(--gold); color: var(--espresso);">Download PDF
+                Menu</a>
+        </div>
+    </section>
+
+    <section class="ambiance" id="ambiance">
+        <div class="menu-header">
+            <span class="section-label">Ambiance</span>
+            <h2 class="section-title">The Space</h2>
+        </div>
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&q=80&w=800"
+                    alt="Cafe Interior">
+                <div class="gallery-overlay"><span>Cozy Nooks</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80&w=800"
+                    alt="Latte Art">
+                <div class="gallery-overlay"><span>Artisan Coffee</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=800"
+                    alt="Restaurant Vibe">
+                <div class="gallery-overlay"><span>Late Nights</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?auto=format&fit=crop&q=80&w=800"
+                    alt="Espresso Machine">
+                <div class="gallery-overlay"><span>The Craft</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&q=80&w=800"
+                    alt="Cafe Food">
+                <div class="gallery-overlay"><span>Fresh Bites</span></div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-info">
+            <span class="section-label" style="color: var(--rose-light);">Find Us</span>
+            <h2 class="section-title">Visit Roza's Café</h2>
+
+            <div class="contact-details">
+                <div class="cd-item">
+                    <i class="ti ti-map-pin"></i>
+                    <div>
+                        <p style="font-weight: 600;">Address</p>
+                        <p style="opacity: 0.7;">Shop 1, Vastu Elite Square, Beed Bypass, Aurangabad</p>
+                    </div>
+                </div>
+                <div class="cd-item">
+                    <i class="ti ti-clock"></i>
+                    <div>
+                        <p style="font-weight: 600;">Hours</p>
+                        <p style="opacity: 0.7;">7:00 AM – 11:00 PM, Every Day</p>
+                    </div>
+                </div>
+                <div class="cd-item">
+                    <i class="ti ti-phone"></i>
+                    <div>
+                        <p style="font-weight: 600;">Phone</p>
+                        <p style="opacity: 0.7;">+91 82087 50957</p>
+                    </div>
+                </div>
+            </div>
+
+            <a href="https://instagram.com/rozascafe" class="ig-handle">@rozascafe</a>
+            <p style="margin-top: 50px; font-size: 12px; opacity: 0.3;">&copy; 2024 Roza's Café. All Rights Reserved.
+            </p>
+        </div>
+        <div class="footer-map">
+            <div class="map-overlay">
+                <i class="ti ti-location"
+                    style="font-size: 40px; color: var(--rose); margin-bottom: 15px; display: block;"></i>
+                <h4>Find your way</h4>
+                <p style="margin-bottom: 20px;">Vastu Elite Square, Near Bajaj Hospital</p>
+                <a href="https://maps.google.com/?q=Roza+Cafe+Aurangabad" target="_blank" class="btn btn-primary">Get
+                    Directions</a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/918208750957" class="whatsapp-btn" target="_blank">
+        <i class="ti ti-brand-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
